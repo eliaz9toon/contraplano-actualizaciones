@@ -1,7 +1,7 @@
 {
-  "version": "3.1.91",
-  "package": "releases/Contraplano_v3.1.91.zip",
-  "sha256": "46b2fea53554da32e29758d29d61c7149b4d1a8a8eec8b88dd9289e109720350",
+  "version": "3.1.92",
+  "package": "releases/Contraplano_v3.1.92.zip",
+  "sha256": "b7d822c49aa812f68f278a3fbb551acc4710e2e76da2ae59c549cfe482f7a6f2",
   "installer": {
     "version": "3.1.59",
     "file": "Contraplano_Instalador.exe",
